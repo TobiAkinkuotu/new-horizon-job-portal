@@ -1,0 +1,36 @@
+
+> new-horizon-job-portal@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.20.10.4:3000
+- Environments: .env
+
+✓ Starting...
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+✓ Ready in 2.5s
+  Reload env: .env
+ GET / 200 in 2.1s (compile: 1301ms, proxy.ts: 162ms, render: 657ms)
+ GET /api/auth/session 200 in 2.8s (compile: 2.7s, render: 57ms)
+ GET /api/auth/session 200 in 43ms (compile: 16ms, render: 27ms)
+ GET /login 200 in 439ms (compile: 240ms, proxy.ts: 13ms, render: 186ms)
+ POST /login 303 in 79ms (compile: 11ms, proxy.ts: 8ms, render: 59ms)
+Welcome email sent to akinkuotutobi6@gmail.com
+ GET /api/auth/callback/google?iss=https%3A%2F%2Faccounts.google.com&code=4%2F0Aci98E9d1MlSieVrZs71VMAF8lZrb9YWTkfnaHpVINRACFnOOQ_V87AF6aG2QMG2iuJxwA&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=0&prompt=consent 302 in 9.4s (compile: 17ms, render: 9.4s)
+ GET / 200 in 150ms (compile: 8ms, proxy.ts: 5ms, render: 137ms)
+ GET /api/auth/session 200 in 1557ms (compile: 34ms, render: 1523ms)
+ GET /api/auth/session 200 in 734ms (compile: 10ms, render: 723ms)
+ GET /login?logout=success&t=1774349033720 200 in 115ms (compile: 8ms, proxy.ts: 7ms, render: 100ms)
+ POST / 303 in 1192ms (compile: 7ms, proxy.ts: 9ms, render: 1175ms)
+ GET /login?logout=success&t=1774349033720 200 in 87ms (compile: 17ms, proxy.ts: 6ms, render: 64ms)
+ POST /login?logout=success&t=1774349033720 303 in 42ms (compile: 9ms, proxy.ts: 6ms, render: 27ms)
+Welcome email sent to akinkuotuo4097@student.babcock.edu.ng
+ GET /api/auth/callback/google?iss=https%3A%2F%2Faccounts.google.com&code=4%2F0Aci98E-2I5ZNfyf3ytjonTbkWFhj1KkWMim3nMShC2qJjrK4uVnZ42x23jfEBat2hrsczQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid&authuser=1&hd=student.babcock.edu.ng&prompt=consent 302 in 5.1s (compile: 11ms, render: 5.1s)
+ GET / 200 in 150ms (compile: 12ms, proxy.ts: 8ms, render: 129ms)
+ GET /api/auth/session 200 in 589ms (compile: 30ms, render: 559ms)
+ GET /api/auth/session 200 in 581ms (compile: 7ms, render: 574ms)
+ GET /jobs 200 in 211ms (compile: 148ms, proxy.ts: 5ms, render: 58ms)
+ GET /profile 200 in 92ms (compile: 48ms, proxy.ts: 9ms, render: 35ms)
+ GET /api/jobs 200 in 3.4s (compile: 90ms, render: 3.3s)
+ GET /api/jobs 200 in 9.2s (compile: 125ms, render: 9.0s)

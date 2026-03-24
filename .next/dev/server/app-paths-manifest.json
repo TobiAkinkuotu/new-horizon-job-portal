@@ -1,0 +1,8 @@
+{
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(candidate)/jobs/page": "app/(candidate)/jobs/page.js",
+  "/(candidate)/profile/page": "app/(candidate)/profile/page.js",
+  "/(marketing)/page": "app/(marketing)/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/jobs/route": "app/api/jobs/route.js"
+}

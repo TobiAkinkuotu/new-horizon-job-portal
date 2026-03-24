@@ -1,0 +1,6 @@
+[00:00:03.148] Server  WARN    ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:03.478] Server  LOG     ✓ Ready in 2.5s
+[00:00:46.778] Server  LOG       Reload env: .env
+[00:03:29.209] Server  LOG     Welcome email sent to akinkuotutobi6@gmail.com
+[00:04:39.892] Server  LOG     Welcome email sent to akinkuotuo4097@student.babcock.edu.ng
+[00:04:57.402] Browser WARN    Image with src "/images/avatar_male.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes

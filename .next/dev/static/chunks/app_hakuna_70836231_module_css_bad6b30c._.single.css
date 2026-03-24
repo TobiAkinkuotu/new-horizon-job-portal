@@ -1,0 +1,25 @@
+/* [project]/app/hakuna_70836231.module.css [app-client] (css) */
+@font-face {
+  font-family: hakuna;
+  src: url("../media/Hakuna-s.p.3872b8e1.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: hakuna Fallback;
+  src: local(Arial);
+  ascent-override: 108.21%;
+  descent-override: 25.94%;
+  line-gap-override: 10.56%;
+  size-adjust: 85.2%;
+}
+
+.hakuna_70836231-module__NzCtvG__className {
+  font-family: hakuna, hakuna Fallback;
+}
+
+.hakuna_70836231-module__NzCtvG__variable {
+  --font-hakuna: "hakuna", "hakuna Fallback";
+}
+
+/*# sourceMappingURL=app_hakuna_70836231_module_css_bad6b30c._.single.css.map*/

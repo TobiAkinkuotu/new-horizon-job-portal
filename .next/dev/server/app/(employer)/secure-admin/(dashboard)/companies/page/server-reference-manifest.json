@@ -1,0 +1,20 @@
+{
+  "node": {
+    "005e77e29cd2256d61f3f63202012ed95adb50e940": {
+      "workers": {
+        "app/(employer)/secure-admin/(dashboard)/companies/page": {
+          "moduleId": "[project]/.next-internal/server/app/(employer)/secure-admin/(dashboard)/companies/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions/auth-actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "signOutAction",
+          "filename": "app/actions/auth-actions.ts"
+        }
+      },
+      "layer": {
+        "app/(employer)/secure-admin/(dashboard)/companies/page": "action-browser"
+      },
+      "exportedName": "signOutAction",
+      "filename": "app/actions/auth-actions.ts"
+    }
+  },
+  "edge": {}
+}
